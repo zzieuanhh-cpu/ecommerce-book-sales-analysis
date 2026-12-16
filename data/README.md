@@ -1,14 +1,12 @@
-# Dataset Documentation
+# Dataset
 
-This folder contains the datasets used in the E-commerce Book Sales Analysis & Bestseller Prediction project.
+This folder contains the original datasets and the final cleaned dataset used in the project.
 
-## Datasets
+## Original Datasets
+- `book_data.csv`
+- `comments.csv`
+- `book_id.csv`
+- `prepared_data_book.csv`
 
-| File | Description |
-|---|---|
-| `prepared_data_book.csv` | Prepared book information dataset. |
-| `book_data.csv` | Main dataset containing product information and sales data. |
-| `comments.csv` | Customer comments and reviews associated with products. |
-| `book_id.csv` | List of product IDs. |
-
-
+## Processed Dataset
+- `tada_data.csv`: The final cleaned dataset generated using Python from the original datasets. It is used for further data analysis and machine learning.
