@@ -11,4 +11,4 @@ This folder contains the datasets used in the E-commerce Book Sales Analysis & B
 | `comments.csv` | Customer comments and reviews associated with products. |
 | `book_id.csv` | List of product IDs. |
 
-*Note: Dataset availability and access are subject to data-sharing permissions.*
+
