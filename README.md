@@ -1,4 +1,5 @@
 A data analytics project exploring book sales performance and predicting bestselling books on an anonymous e-commerce marketplace in Vietnam.
+
 1. Project Overview
 
 This project focuses on analyzing sales data from an anonymous e-commerce marketplace specializing in books in Vietnam.
@@ -29,6 +30,7 @@ SQL Server
 Google Colab
 Power BI
 Machine Learning
+
 4. Datasets
 
 The project uses four datasets:
