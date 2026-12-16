@@ -72,6 +72,10 @@ Currently in progress.
 8. Repository Structure
 
 
+
+## 8. Repository Structure
+
+```text
 ecommerce-book-sales-analysis/
 │
 ├── README.md
@@ -90,4 +94,5 @@ ecommerce-book-sales-analysis/
 │
 └── pdf/
     └── Final project report (.pdf)
-   
+```
+
