@@ -4,7 +4,7 @@ This folder contains the original datasets and the final cleaned dataset used in
 
 ## Original Datasets
 - `book_data.csv`
-- `comments.csv`
+- `comments.csv`: Original customer review dataset. Not included in this repository due to file size limitations.
 - `book_id.csv`
 - `prepared_data_book.csv`
 
