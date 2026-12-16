@@ -70,6 +70,8 @@ Final Report: A PDF presentation summarizing analytical findings, insights, and 
 Currently in progress.
 
 8. Repository Structure
+
+
 ecommerce-book-sales-analysis/
 │
 ├── README.md
